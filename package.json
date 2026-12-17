@@ -18,7 +18,7 @@
     "nw": "^0.83.0",
     "nw-builder": "^4.28.0",
     "typescript": "^5.2.2",
-    "vite": "^8.1.6"
+    "vite": "^8.1.7"
   },
   "dependencies": {
     "phaser": "^3.70.0"
