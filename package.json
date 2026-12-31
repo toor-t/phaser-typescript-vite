@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "nw": "^0.83.0",
-    "nw-builder": "^4.28.0",
+    "nw-builder": "^4.28.2",
     "typescript": "^5.2.2",
     "vite": "^8.1.7"
   },
